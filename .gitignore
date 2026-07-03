@@ -1,0 +1,27 @@
+# Python internals
+**/__pycache__/
+*.pyc
+build/
+*.egg-info/
+.pytest_cache/
+
+# Environment and secrets (CRITICAL)
+.venv/
+.env
+
+# Logs
+*.log
+
+# Data: ignore everything by default, then keep only the public-domain sample
+# document and its prebuilt index. Any other documents/indexes you create stay local.
+data/*
+!data/raw
+data/raw/*
+!data/raw/othello.txt
+!data/vector_db
+data/vector_db/*
+!data/vector_db/othello_index_vectors.npy
+!data/vector_db/othello_index_chunks.json
+
+# Editor settings
+.vscode/
